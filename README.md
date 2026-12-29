@@ -1,18 +1,27 @@
-# Pushkar Karate Academy — Phase 01 Cinematic First-Look Demo
+# Team Called — Pushkar Karate Academy (Demo 2)
 
-Built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, **GSAP (ScrollTrigger)**, and **Framer Motion**.
+Client-facing Demo 2 website, player registration workflow, and administrative dashboard demonstration built with **Next.js 14 (App Router)**, **React 18**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **GSAP**.
 
-## Quick Start
+> **Important:** Demo 2 is a client concept preview using local session state only. No production authentication, database, or permanent storage is active.
+
+## Local Development & Verification
 
 ```bash
 npm install
+npm run lint
+npm run build
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+## Vercel Preview Deployment (Without Overwriting Production)
 
-## Replacing Placeholders (1-Minute Handover)
+```bash
+# 1. Push to a dedicated preview branch (do NOT merge to production main)
+git checkout -b demo-2-preview
+git add .
+git commit -m "feat: Pushkar Karate Academy Demo 2 preview"
+git push -u origin demo-2-preview
 
-1. **Academy Introduction Video**: Replace `public/video/academy-intro.mp4` with the final academy film (or update `ACADEMY_CONFIG.introVideo.src` in `src/config/academy.ts`).
-2. **Owner Name, Phone, Address & Social Media**: Edit `ACADEMY_CONFIG.contact` in `src/config/academy.ts`. Both the post-video reveal and the footer read from that single config object.
-3. **Sample Announcement**: Edit or remove `ACADEMY_CONFIG.sampleUpdate` in `src/config/academy.ts` when Phase 02 live updates are implemented.
+# 2. Or deploy directly as a Vercel Preview URL (omit --prod!)
+npx vercel
+```
